@@ -1,0 +1,20 @@
+Q: what is time complexity 
+A: Rate at which the time taken increases with respect to input size
+
+Note: 
+|     /
+|    /
+|   /
+|  /
+| /
+|/    angle is called Q (theta)
+----------------------
+
+Big O : worst case 
+Theta : average case 
+Omega : best case
+
+
+Space complexity 
+Auxilary Space : Space that take to solve the problem 
+Input Space : Space that taken to 
